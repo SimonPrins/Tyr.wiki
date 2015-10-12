@@ -12,6 +12,8 @@ More information: [Build Orders](https://github.com/SimonPrins/Tyr/wiki/Build-Or
 ### Agents
 Agents and the related classes can be found in the Agents folder. These classes are used to control single units. Agents can define their own behaviour, but they can also be issued Commands.
 
+More information: [Agents](https://github.com/SimonPrins/Tyr/wiki/Agents)
+
 ### Unit Groups
 The UnitGroup classes can be found in the UnitGroups folder. These UnitGroups manage certain groups of units. They each have a list of all agents that they control.
 
