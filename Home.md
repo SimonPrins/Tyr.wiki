@@ -1,2 +1,14 @@
 # Tyr
 Tyr is an AI that plays StarCraft: Brood War. It is developed in Java by Simon Prins. It is currently built to play as Terran. It mostly uses mech. It sometimes sticks to bio and it will occasionally go for Battlecruisers. It controls individual units through Agents. It also has a system for managing groups of units. It can perform multiple different strategies. These are defined as BuildOrder classes.
+
+## Structure of the program
+The program is divided up into the following parts:
+
+### Build orders
+The BuildOrders can be found in the Builds folder. These classes describe a build order for the bot. Apart from describing what buildings the bot should build, this also manages some things that can be different per build. For instance it can determine how many workers will mine gas per refinery, or when a scouting worker will be sent out. 
+
+### Agents
+
+### Unit Groups
+
+### Management classes
