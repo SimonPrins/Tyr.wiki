@@ -13,5 +13,7 @@ More information: [Build Orders](https://github.com/SimonPrins/Tyr/wiki/Build-Or
 Agents and the related classes can be found in the Agents folder. These classes are used to control single units. Agents can define their own behaviour, but they can also be issued Commands.
 
 ### Unit Groups
+The UnitGroup classes can be found in the UnitGroups folder. These UnitGroups manage certain groups of units. They each have a list of all agents that they control.
 
 ### Management classes
+In the src folder a number of management classes, each with different tasks, can be found.
