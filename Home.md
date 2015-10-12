@@ -10,6 +10,7 @@ The BuildOrders can be found in the Builds folder. These classes describe a buil
 More information: [Build Orders](https://github.com/SimonPrins/Tyr/wiki/Build-Orders)
 
 ### Agents
+Agents and the related classes can be found in the Agents folder. These classes are used to control single units. Agents can define their own behaviour, but they can also be issued Commands.
 
 ### Unit Groups
 
