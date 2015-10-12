@@ -7,6 +7,8 @@ The program is divided up into the following parts:
 ### Build orders
 The BuildOrders can be found in the Builds folder. These classes describe a build order for the bot. Apart from describing what buildings the bot should build, this also manages some things that can be different per build. For instance it can determine how many workers will mine gas per refinery, or when a scouting worker will be sent out. 
 
+More information: [Build Orders](https://github.com/SimonPrins/Tyr/wiki/Build-Orders)
+
 ### Agents
 
 ### Unit Groups
