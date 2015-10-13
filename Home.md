@@ -17,5 +17,7 @@ More information: [Agents](https://github.com/SimonPrins/Tyr/wiki/Agents)
 ### Unit Groups
 The UnitGroup classes can be found in the UnitGroups folder. These UnitGroups manage certain groups of units. They each have a list of all agents that they control.
 
+More information: [Unit Groups](https://github.com/SimonPrins/Tyr/wiki/Unit-Groups)
+
 ### Management classes
 In the src folder a number of management classes, each with different tasks, can be found.
