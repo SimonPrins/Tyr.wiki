@@ -10,6 +10,9 @@ This class allows the easy recording and displaying of debug messages. Calling t
 ## DefensiveStructures
 The DefensiveStructures class is used to manage defensive structure such as barracks and missile turrets. One DefensiveStructures object is created for every base that is built (including the starting base).
 
+## PlayerProfile
+The PlayerProfile class allows you to hard code the use of specific builds against certain opponents. This is a temporary solution. If an opponent were to change its build, our bot will be unable to adept. If the opponent uses a slightly different name, our bot also will not be able to select the appropriate build. The intention is that in future version, Tyr will be able to select the appropriate build based on the recorded previous experiences. In this case this class will no longer be needed.
+
 ## Scanner
 This class tracks which parts of the map are visible. When the opponents main base has been destroyed, if he still has buildings left, this class will take over control of units and send them out to parts of the map that haven't been seen yet, to try to find the remaining buildings.
 
